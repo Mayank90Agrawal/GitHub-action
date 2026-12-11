@@ -5,7 +5,7 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: "Hello boy"
-              run: eco "welcome boy this is second workflow"
+              run: echo "welcome boy this is second workflow"
 
     Girl-job:
         runs-on: ubuntu-latest
