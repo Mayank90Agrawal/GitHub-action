@@ -1,0 +1,14 @@
+name: Second workflow
+on: push
+jobs:
+    Boy-job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: "Hello boy"
+              run: eco "welcome boy this is second workflow"
+
+    Girl-job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: "Hello girl"
+              run: echo "welcome sexy girl"          
