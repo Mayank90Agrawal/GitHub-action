@@ -1,9 +1,5 @@
 name: validate files
-on:
-  workflow_run:
-    workflows: [first-workflow]
-    types:
-      completed
+on: workflow_dispatch
 jobs:
 
     validate-file:
